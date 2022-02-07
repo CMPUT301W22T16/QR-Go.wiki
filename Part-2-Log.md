@@ -5,11 +5,11 @@ Meeting Feb 6, 2022, at 6:45 pm
 
 To do:
 
-BackLog, reference in github. Responsible: Faris, Marco
+BackLog, reference in github. made by: Faris, Marco
 
-UserInterface, figma. Responsible: Weichen, Landyn
+UserInterface, figma type, made by: Weichen, Landyn
 
-CRC, jamboard Resposible: Darius Matthew
+CRC, jamboard type, made by: Darius Matthew
 
 
 **Questions for TA:**
