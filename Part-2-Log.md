@@ -14,4 +14,4 @@ CRC, jamboard type, made by: Darius Matthew
 
 **Questions for TA:**
 1. How to uniquely identify each QR code? Hash? Geolocation? Need to prevent users from taking duplicate photos and need to connect multiple players to the same QR code
-2. How user QR codes will work. I.e, generating and scanning others' codes to get their game status. What information will this give the user that is not already readily available on profile pages?
+2. How user QR codes will work. I.e, generating and scanning others' codes to get their game status. What information will this give the user that is not already readily available on profile pages? Is it supposed to replace searching for profile (like how snapchat has snapcodes)
