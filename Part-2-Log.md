@@ -16,4 +16,5 @@ CRC, jamboard type, made by: Darius Matthew
 1. How to uniquely identify each QR code? Hash? Geolocation? Need to prevent users from taking duplicate photos and need to connect multiple players to the same QR code
 2. How user QR codes will work. I.e, generating and scanning others' codes to get their game status. What information will this give the user that is not already readily available on profile pages? Is it supposed to replace searching for profile (like how snapchat has snapcodes)
 3. What is meant by "As a player, I do not want to log into my application using a username and password as my device can identify me." Are we not supposed to give users passwords?
+4. Format of Geolocation?
 
