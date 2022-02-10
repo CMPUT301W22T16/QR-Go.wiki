@@ -8,6 +8,6 @@
 ## Files
 
 | Version | File | 
-| --- | --- |
-|2|   | [First Figma mockup](https://github.com/CMPUT301W22T16/QR-Go/blob/main/doc/mockups/mockup_v2.pdf)|
-|1|  | [Initial rough draft](https://github.com/CMPUT301W22T16/QR-Go/blob/main/doc/mockups/mockup_v1.png) |
+| ------- | ---- |
+| 2 | [First Figma mockup](https://github.com/CMPUT301W22T16/QR-Go/blob/main/doc/mockups/mockup_v2.pdf) |
+| 1 | [Initial rough draft](https://github.com/CMPUT301W22T16/QR-Go/blob/main/doc/mockups/mockup_v1.png) |
