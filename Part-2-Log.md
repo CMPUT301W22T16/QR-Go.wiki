@@ -2,6 +2,12 @@ Welcome to the QR-Go wiki!
 
 Meeting Feb 6, 2022, at 6:45 pm
 
+## Deliverables
+1. [Product Backlog](https://github.com/CMPUT301W22T16/QR-Go/projects/2)
+2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T16/QR-Go/wiki/UI-Design)
+3. [Object-Oriented Analysis - CRC Cards](https://github.com/CMPUT301W22T16/QR-Go/blob/main/doc/diagrams/Initial%20CRC%20Cards.pdf)
+4. [Tool use](https://github.com/CMPUT301W22T16/QR-Go/commits/main)
+
 
 To do:
 
