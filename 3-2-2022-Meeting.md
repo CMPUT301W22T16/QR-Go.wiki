@@ -1,4 +1,7 @@
 **Mark was 5/8**
+*Satisfactory (5)*
+> A project submission that is missing components. Inconsistency is key. Shows understanding of concepts.
+
 
 ## TA Comments
 * CRC cards was too brief. Didn't elaborate on why the story was needed
