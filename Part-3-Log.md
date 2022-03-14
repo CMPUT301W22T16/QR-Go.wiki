@@ -1,5 +1,5 @@
 # Deliverables
-1. **Addressing Feedback**: added owner stories
+1. **Addressing Feedback**: added owner stories, updated figma mockup and UML
 
 2. **Code Base of Prototype**: part 3 branch
 
