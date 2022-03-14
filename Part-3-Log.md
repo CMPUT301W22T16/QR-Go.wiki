@@ -1,23 +1,23 @@
 # Deliverables
 1. **Addressing Feedback**: added owner stories
 
-2. **Code Base of Prototype**:
+2. **Code Base of Prototype**: part 3 branch
 
-3. **Code Documentation**:
+3. **Code Documentation**: [Javadocs online](https://cmput301w22t16.github.io/QR-Go/outputs/javadoc/index.html)
 
-4. **Test Cases**:
+4. **Test Cases**: [All test cases online](https://cmput301w22t16.github.io/QR-Go/reports/tests/testDebugUnitTest/index.html)
 
-5. **Object-Oriented Design**:
+5. **Object-Oriented Design**: [All of our object classes](https://cmput301w22t16.github.io/QR-Go/outputs/javadoc/allclasses.html)
 
-6. **Product Backlog**:
+6. **Product Backlog**: [Github projects board](https://github.com/CMPUT301W22T16/QR-Go/projects/2?fullscreen=true)
 
-7. **User Interface Mockups and Storyboard Sequences**:
+7. **User Interface Mockups and Storyboard Sequences**: [Figma mockups](https://github.com/CMPUT301W22T16/QR-Go/wiki/UI-Design)
 
-8. **Sprint Planning and Reviews**:
+8. **Sprint Planning and Reviews**: [Meeting minutes and sprint planning](https://github.com/CMPUT301W22T16/QR-Go/wiki)
 
-9. **Demonstration**:
+9. **Demonstration**
 
-10. **Tool use**:
+10. **Tool use**: [Github commits](https://github.com/CMPUT301W22T16/QR-Go/commits/main) and [Github  activity pulse](https://github.com/CMPUT301W22T16/QR-Go/pulse)
 
 ______________________________________________________
 Meeting Feb 9, 2022, at 3:00PM
