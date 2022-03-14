@@ -1,7 +1,7 @@
 # Deliverables
 1. **Addressing Feedback**: added owner stories, updated figma mockup and UML
 
-2. **Code Base of Prototype**: part 3 branch
+2. **Code Base of Prototype**: [main branch](https://github.com/CMPUT301W22T16/QR-Go)
 
 3. **Code Documentation**: [Javadocs online](https://cmput301w22t16.github.io/QR-Go/outputs/javadoc/index.html)
 
