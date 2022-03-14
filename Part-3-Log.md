@@ -7,7 +7,7 @@
 
 4. **Test Cases**: [All test cases online](https://cmput301w22t16.github.io/QR-Go/reports/tests/testDebugUnitTest/index.html)
 
-5. **Object-Oriented Design**: [All of our object classes](https://cmput301w22t16.github.io/QR-Go/outputs/javadoc/allclasses.html)
+5. **Object-Oriented Design**: [UML diagram](https://github.com/CMPUT301W22T16/QR-Go/blob/main/doc/diagrams/QRGo_UML.png) and [all of our object classes](https://cmput301w22t16.github.io/QR-Go/outputs/javadoc/allclasses.html)
 
 6. **Product Backlog**: [Github projects board](https://github.com/CMPUT301W22T16/QR-Go/projects/2?fullscreen=true)
 
