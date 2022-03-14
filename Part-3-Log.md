@@ -11,7 +11,7 @@
 
 6. **Product Backlog**: [Github projects board](https://github.com/CMPUT301W22T16/QR-Go/projects/2?fullscreen=true)
 
-7. **User Interface Mockups and Storyboard Sequences**: [Figma mockups](https://github.com/CMPUT301W22T16/QR-Go/wiki/UI-Design)
+7. **User Interface Mockups and Storyboard Sequences**: [Mockups wiki](https://github.com/CMPUT301W22T16/QR-Go/wiki/UI-Design) and [Figma Mockup](https://www.figma.com/file/p4YQpmAkAw2VkmGpXoKw7v/QR-GO-UI-Final-Draft)
 
 8. **Sprint Planning and Reviews**: [Meeting minutes and sprint planning](https://github.com/CMPUT301W22T16/QR-Go/wiki)
 
