@@ -1,5 +1,5 @@
 # Deliverables
-1. **Addressing Feedback**:
+1. **Addressing Feedback**: added owner stories
 
 2. **Code Base of Prototype**:
 
