@@ -66,6 +66,7 @@ US 09.0X.01 As an owner, I want to be able to delete QR codes that are bad or ma
 
 US 09.0X.01 As an owner, I want to be able to delete players.
 
+
 Extra Features:
 
 Photos for users, circular, images saved as squares
