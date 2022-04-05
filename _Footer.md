@@ -2,11 +2,15 @@ As of April 5th, the project has concluded.
 All the user stories have been completed
 Here is the list of user stories:
 
+Map:
+
 US 06.01.01 As a player, I want to see a map of geo-locations of nearby QR codes.
 
 US 04.0X.01 As a player, I do not want to log into my application using a username and password as my device can identify me.
 
 US 04.01.01 As a player, I want a profile with a unique username and my contact information.
+
+Adding QR
 
 US 01.01.01 As a player, I want to add new QR codes to my account.
 
@@ -15,6 +19,8 @@ US 02.0X.01 As a player, I want to be able to scan QR codes and record a photo o
 US 08.0X.01 As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
 
 US 08.0X.01 As a player, I want to be able to decline recording geolocation for privacy reasons.
+
+Player Info
 
 US 01.0X.01 As a player, I want to see my highest and lowest scoring QR codes.
 
@@ -25,6 +31,8 @@ US 01.0X.01 As a player, I want to see the total number of QR codes that I have 
 US 01.02.01 As a player, I want to see what QR codes I have added to my account.
 
 US 01.0X.01 As a player, I want to remove QR codes from my account.
+
+Search
 
 US 02.0X.01 As a player, I want to be able to browse QR codes that other players have scanned.
 
@@ -40,6 +48,8 @@ US 07.0X.01 As a player, I want an estimate of my ranking for the total number o
 
 US 07.0X.01 As a player, I want an estimate of my ranking for a total sum of scores of QR codes scanned.
 
+QR code
+
 US 02.0X.01 As a player, I want to be able to comment on QR codes.
 
 US 01.0X.01 As a player, I want to see other player’s profiles
@@ -47,6 +57,8 @@ US 01.0X.01 As a player, I want to see other player’s profiles
 US 03.0X.01 As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status.
 
 US 03.0X.01 As a player, I want to be able to generate a QR code so that I can log in to another device with the same account. 
+
+Owner
 
 US 09.0X.01 As an owner, I don’t want to store big images online.
 
