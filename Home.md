@@ -85,10 +85,15 @@ Potential features we could have added / issues:
 
 > Reduce the number of reads of photos from firestore
 
-> not reproduce NavBar, activity intent
+> Not reproduce NavBar, activity intent
 
-> loading screen
+> Loading screen
 
-> check/notification when something is deleted
+> Check/notification when something is deleted
 
+> Naming scheme of qrcodes
+
+> Adding an app icon
+
+> Map thumbnail (picture)
 
