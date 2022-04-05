@@ -12,7 +12,7 @@ Here is the list of user stories:
 
 > > US 04.01.01 As a player, I want a profile with a unique username and my contact information.
 
-> > Adding QR
+> Adding QR
 
 > > US 01.01.01 As a player, I want to add new QR codes to my account.
 
