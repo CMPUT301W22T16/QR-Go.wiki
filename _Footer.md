@@ -66,5 +66,26 @@ US 09.0X.01 As an owner, I want to be able to delete QR codes that are bad or ma
 
 US 09.0X.01 As an owner, I want to be able to delete players.
 
+Extra Features:
+
+Photos for users, circular, images saved as squares
+
+sort algorithms for search
+
+3 scanners in one, confetti added
+
+Addresses with geocoded location
+
+
+
+Potential features we could have added / issues:
+
+Reduce the number of reads of photos from firestore
+
+not reproduce NavBar, activity intent
+
+loading screen
+
+check/notification when something is deleted
 
 
