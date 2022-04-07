@@ -1,6 +1,6 @@
 Welcome to the QR-Go wiki!
 
-As of April 5th, the project has concluded.
+As of April 5th 2022, the project has concluded.
 All the user stories have been completed
 Here is the list of user stories:
 
@@ -83,11 +83,11 @@ Extra Features:
 
 Potential features we could have added / issues:
 
-> Reduce the number of reads of photos from firestore
+> Reduce the number of reads of photos from firestore (add a check if photo exists)
 
-> Not reproduce NavBar, activity intent
+> Not reproduce NavBar, activity intent (do this by using an android template)
 
-> Loading screen
+> Loading screen (initial grab)
 
 > Check/notification when something is deleted
 
@@ -97,3 +97,4 @@ Potential features we could have added / issues:
 
 > Map thumbnail (picture)
 
+> live updated on comments ( adding a snapshot listener)
